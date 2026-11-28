@@ -13,7 +13,7 @@ I maintain structured repositories to showcase my academic and practical journey
 
 - 🎓 1st Semester BS Computer Science Undergraduate at Arid University.
 - 💻 Core Tech Stack: C++, Python.
-- 🌐 Web Development: HTML, CSS, JavaScript.
+- 🌐 C++ , Python 
 - 🛠️ Tools & Environments: VS Code, Git & GitHub, Dev-C++.
 - 🌱 Passionate about writing clean code and building useful software solutions.
 
@@ -23,9 +23,7 @@ I maintain structured repositories to showcase my academic and practical journey
 | Categories | Technologies & Tools |
 | :--- | :--- |
 | **Languages** | C++, Python |
-| **Web & Design** | HTML, CSS, JavaScript, Responsive Layouts |
 | **Tools** | VS Code, Git, GitHub, Dev-C++ |
-| **Currently Learning** | Data Structures & Algorithms, OOP |
 
 ---
 🚀 What I'm Working On
@@ -39,4 +37,4 @@ I maintain structured repositories to showcase my academic and practical journey
 
 I am open to learning opportunities, collaborations, and guidance from experienced developers.
 
-💼 LinkedIn: [Add your LinkedIn link here]
+💼 LinkedIn: www.linkedin.com/in/muzaffir-mohsin-797a71452
